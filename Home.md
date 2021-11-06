@@ -10,7 +10,7 @@ Feedback is always very welcome 😄
 
 # E-MU
 
-* [ERM24064-display-adapter-E-MU-Samplers](https://github.com/bzeiss/synth-pcbs/wiki/ERM24064-display-adapter-E-MU-Samplers)
+* [ERM24064 display adapter E-MU-Samplers](https://github.com/bzeiss/synth-pcbs/wiki/ERM24064-display-adapter-E-MU-Samplers)
 
 # Roland
 
