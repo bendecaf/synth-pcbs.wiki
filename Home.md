@@ -12,9 +12,11 @@ Feedback is always very welcome 😄
 
 ## E-MU
 
-* [ERM24064 display adapter E-MU-Samplers](https://github.com/bzeiss/synth-pcbs/wiki/ERM24064-display-adapter-E-MU-Samplers)
+* [ERM24064 display adapter E-MU samplers](https://github.com/bzeiss/synth-pcbs/wiki/ERM24064-display-adapter-E-MU-Samplers)
 
 ## Roland
+
+* [Compact MSX PS/2-USB mouse adapter for Roland samplers](https://github.com/bzeiss/synth-pcbs/wiki/Compact-MSX-PS-2-USB-mouse-adapter)
 
 
 
