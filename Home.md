@@ -7,3 +7,12 @@ I tinker with electronics, release stuff when I feel like it and I make it publi
 Be smart. Don't just trust the stuff I offer for download here. Take a look at the schematic and the PCB design beforehand.
 
 Feedback is always very welcome 😄
+
+# E-MU
+
+* [ERM24064-display-adapter-E-MU-Samplers](https://github.com/bzeiss/synth-pcbs/wiki/ERM24064-display-adapter-E-MU-Samplers)
+
+# Roland
+
+
+
