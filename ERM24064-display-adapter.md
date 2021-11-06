@@ -3,8 +3,8 @@ This is a small adapter PCB for replacing the display for E-MU E4-series sampler
 ### Images
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/884834/140622465-648025d6-7280-4ff9-ab2a-16b66d254d23.jpg" width="250">
-  <img src="https://user-images.githubusercontent.com/884834/140622466-67722e5e-4cb7-4f8b-89c5-db033e149091.jpg" width="250"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/140622465-648025d6-7280-4ff9-ab2a-16b66d254d23.jpg" height="450">
+  <img src="https://user-images.githubusercontent.com/884834/140622466-67722e5e-4cb7-4f8b-89c5-db033e149091.jpg" height="450"><br/>
   <img src="https://user-images.githubusercontent.com/884834/140622463-ebeb6f7c-c56b-4a86-a782-2bc07c3ceff1.jpg" width="780"><br/>
   <img src="https://user-images.githubusercontent.com/884834/140622464-ed2cb3c7-4ca6-4c6f-815c-755506ca38a0.jpg" width="780">
 </p>
