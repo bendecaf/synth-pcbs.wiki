@@ -55,3 +55,6 @@ This section needs your feedback. Feel free to add a compatibility confirmation 
 | ------------- | ---------- | ----------------------------------- | 
 | E5000 Ultra   | Yes        | [bzeiss](https://github.com/bzeiss) |
 
+### Where can I get this?
+
+The project is open-source. The schematics, pcb layout and gerbers are free. You can therefore build your own adapter. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I do sometimes have a few spare ones that I may decide to offer.
