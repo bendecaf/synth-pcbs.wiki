@@ -9,8 +9,6 @@ This is a small adapter PCB for replacing the display for E-MU E4-series sampler
   <img src="https://user-images.githubusercontent.com/884834/127345339-07a29225-bfab-4588-b0c8-9b17fc1d1aa0.jpg" width="450">
 </p>
 
-(excuse the soldering, I only had a cheap iron available with no flux and wick).
-
 ### Schematic, Layout and Gerbers
 
 - [Schematic](https://github.com/bzeiss/synth-pcbs/raw/main/emu-iv/ERM24064-adapter/erm24064-schematic.pdf)
