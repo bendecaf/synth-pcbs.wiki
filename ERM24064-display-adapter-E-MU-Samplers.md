@@ -1,10 +1,5 @@
 his is a small adapter PCB for replacing the display for E-MU E4-series samplers (tested with E-MU E5000 Ultra). The ERM24064 is fully compatible to T6963 and is thus mostly a plug and play replacement. However, the contrast needs to be adjusted in order to work with EMU samplers. The adapter PCB provides control for the contrast and backlight through trim pots. Other than that, it's mostly a pass-through PCB and just a (maybe) nicer solution than integrating the trim pots in the wiring. The PCB is a result of pointers given in the E-MU Emulator IV User Group and Music Gear Display Retrofits on Facebook who had built this solution already (without a special adapter PCB).
 
-### Schematic & Layout
-
-- [Schematic](https://github.com/bzeiss/synth-pcbs/raw/main/emu-iv/ERM24064-adapter/erm24064-schematic.pdf)
-- [PCB layout](https://github.com/bzeiss/synth-pcbs/raw/main/emu-iv/ERM24064-adapter/erm24064-pcblayout.pdf)
-
 ### Images
 
 <p float="left">
@@ -15,6 +10,12 @@ his is a small adapter PCB for replacing the display for E-MU E4-series samplers
 </p>
 
 (excuse the soldering, I only had a cheap iron available with no flux and wick).
+
+### Schematic, Layout and Gerbers
+
+- [Schematic](https://github.com/bzeiss/synth-pcbs/raw/main/emu-iv/ERM24064-adapter/erm24064-schematic.pdf)
+- [PCB layout](https://github.com/bzeiss/synth-pcbs/raw/main/emu-iv/ERM24064-adapter/erm24064-pcblayout.pdf)
+- [Gerber](https://github.com/bzeiss/synth-pcbs/blob/main/emu-iv/ERM24064-adapter/gerber/ERM24064-v1.0.zip)
 
 ### Bill of Materials
 
@@ -45,3 +46,12 @@ Equipment needed:
 - Step 6: Adjust RC2 (backlight) and adjust it to your liking. However, make sure that the same contrast on the E4 is confiured to a useful setting when adjusting the trimpots (Master->Setup->Misc->Contrast=+0). As I'm not sure how much resistance there is on the actual display board, I suggest to have the backlight not fully turned on, but leave some amount of resistance on the trimpot.
 - Step 7: If everything works, you can mount the new display. Remove the backlight connector of the old display from the mainboard (CN2 for Ultra mainboards). It's not needed when using the new display with the display adapter as the backlight receives its power and ground from the display connector. 
 - Step 8: close the sampler again.
+
+### Compatibility
+
+This section needs your feedback. Feel free to add a compatibility confirmation if you have tested the PCB in your sampler.
+
+| Device        | Compatible | Tested by                           | 
+| ------------- | ---------- | ----------------------------------- | 
+| E5000 Ultra   | Yes        | [bzeiss](https://github.com/bzeiss) |
+
