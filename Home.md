@@ -8,8 +8,6 @@ Be smart. Don't just trust the stuff I offer for download here. Take a look at t
 
 Feedback is always very welcome 😄
 
-# PCBs
-
 ## E-MU
 
 * [ERM24064 display adapter E-MU samplers](https://github.com/bzeiss/synth-pcbs/wiki/ERM24064-display-adapter-E-MU-Samplers)
