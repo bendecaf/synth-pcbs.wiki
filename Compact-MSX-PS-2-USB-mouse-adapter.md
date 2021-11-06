@@ -5,8 +5,8 @@ The PCB is done and ordered, however, it isn't tested yet. So this little device
 ### Images
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/884834/140622661-3bba59f7-a29d-4e42-977d-527bae956194.jpg" height="450">
-  <img src="https://user-images.githubusercontent.com/884834/140622663-55c978b2-57b1-43da-81e8-9bcf4b309d61.jpg" height="450"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/140622661-3bba59f7-a29d-4e42-977d-527bae956194.jpg" height="350">
+  <img src="https://user-images.githubusercontent.com/884834/140622663-55c978b2-57b1-43da-81e8-9bcf4b309d61.jpg" height="350"><br/>
 </p>
 
 
