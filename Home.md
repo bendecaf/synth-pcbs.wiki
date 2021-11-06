@@ -8,7 +8,7 @@ Be smart. Don't just trust the stuff I offer for download here. Take a look at t
 
 Feedback is always very welcome 😄
 
-# Table of Contents
+# PCBs
 
 ## E-MU
 
