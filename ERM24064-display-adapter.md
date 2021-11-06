@@ -55,4 +55,4 @@ This section needs your feedback. Feel free to add a compatibility confirmation 
 
 ### Where can I get this?
 
-The project is open-source. The schematics, pcb layout and gerbers are free. You can therefore build your own adapter and even sell them if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I do sometimes have a few spare ones that I may decide to offer.
+The project is open-source and DIY. You can therefore build your own adapter and even sell it if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I do sometimes have a few spare ones that I may decide to offer.
