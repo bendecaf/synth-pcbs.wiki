@@ -3,10 +3,10 @@ This is a small adapter PCB for replacing the display for E-MU E4-series sampler
 ### Images
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/884834/127341468-0918074d-10b2-4ca4-a909-95c9aaf23048.png" width="250">
-  <img src="https://user-images.githubusercontent.com/884834/127341538-cb33b2b2-d624-414b-addd-1f36439a2f29.png" width="250">
-  <img src="https://user-images.githubusercontent.com/884834/127345071-0c13f12a-3d36-4c66-9a55-e97e7d114562.jpg" width="350">
-  <img src="https://user-images.githubusercontent.com/884834/127345339-07a29225-bfab-4588-b0c8-9b17fc1d1aa0.jpg" width="450">
+  <img src="https://user-images.githubusercontent.com/884834/140622465-648025d6-7280-4ff9-ab2a-16b66d254d23.jpg" width="250">
+  <img src="https://user-images.githubusercontent.com/884834/140622466-67722e5e-4cb7-4f8b-89c5-db033e149091.jpg" width="250"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/140622463-ebeb6f7c-c56b-4a86-a782-2bc07c3ceff1.jpg" width="780"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/140622464-ed2cb3c7-4ca6-4c6f-815c-755506ca38a0.jpg" width="780">
 </p>
 
 ### Schematic, Layout and Gerbers
