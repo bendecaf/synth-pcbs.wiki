@@ -30,12 +30,12 @@ Note: this is a description for DIY users. For experienced users, there are more
 Start up Arduino IDE and go to File->Preferences. At the bottom, there is a list of board urls ("Additional Boards Manager URLs"). Add the following URL at the end of the list, it must be separated by a comma from the previous board url: https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json
 1. Go to Tools->Boards->Board Manager. Search for MiniCore and press install.
 1. Select Tools->Boards->MiniCore->Atmega168. Check the following settings:
-  * Clock: external 16Mhz
-  * BOD: BOD 2.7V
-  * EEPROM: EEPROM retained
-  * Compiler LTO: LTO disabled
-  * Variant: 168P / 168PA
-  * Bootloader: YES (UART0)
+    * Clock: external 16Mhz
+    * BOD: BOD 2.7V
+    * EEPROM: EEPROM retained
+    * Compiler LTO: LTO disabled
+    * Variant: 168P / 168PA
+    * Bootloader: YES (UART0)
 1. Connect the AVR ISP programmer to the ISP port on the board. Make sure you choose the correct orientation.
 1. Select Tools->Burn Bootloader. Watch out for success messages. After that, the atmega168pa should have a bootloader.
 1. Download the file https://github.com/bzeiss/synth-pcbs/blob/main/roland-sxxx/msx-mouse-adapter/arduino/msxmouse.ino and open it with the Arduino IDE.
