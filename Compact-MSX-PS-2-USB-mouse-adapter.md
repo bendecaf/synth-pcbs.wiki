@@ -1,8 +1,8 @@
 **Work in Progress**
 
-This is a more compact version of the MSX PS/2-USB mouse adapter for Roland samplers. I have found this Arduino-based solution on the Internet in an [MSX forum](https://www.msx.org/forum/msx-talk/hardware/use-10eu-connect-modern-mouse-msx) along with [this page](http://www.plzi.com/aanta/s770.asp) and [this page](http://www.johanmeuwissen.nl/msx/images/d/da/Mouse.ino). In addition, there is a seller on ebay who seems to sell an adapter. However, I though it would be more fun to build my own version of it with a smaller size and SMD components.
+This is a more compact version of the MSX PS/2-USB mouse adapter for Roland samplers. I have found this Arduino-based solution on the Internet in an [MSX forum](https://www.msx.org/forum/msx-talk/hardware/use-10eu-connect-modern-mouse-msx) along with [this page](http://www.plzi.com/aanta/s770.asp) and [this page](http://www.johanmeuwissen.nl/msx/images/d/da/Mouse.ino). In addition, there is a seller on ebay who seems to sell an adapter. However, I thought it would be more fun to build my own version of the hardware in a smaller size and SMD components. I want to stress that the actual design is not my own, I simply improved what it is available to suit my own preferences.
 
-The PCB is done and ordered, however, it isn't tested yet. So this little device is **work in progress**.
+Update 13.11.2021: prototype is assembled and works. Documentation and assembly files for JLCPCB are left to do.
 
 ### Images
 
@@ -18,8 +18,17 @@ The PCB is done and ordered, however, it isn't tested yet. So this little device
 
 
 ### Schematic, Layout and Gerbers
+
+TODO. Work in progress.
+
 ### Bill of Materials
+
+TODO. Work in progress.
+
 ### Build instructions
+
+TODO. Work in progress.
+
 ### Software programming instructions
 Note: this is a description for DIY users. For experienced users, there are more efficient ways to program the atmega168pa.
 
