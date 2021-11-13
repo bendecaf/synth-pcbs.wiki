@@ -50,4 +50,4 @@ The following devices have been tested and seem to work well:
 
 ### Where can I get this?
 
-The hardware design is open-source. It is designed to be assembled by the user in a DIY fashion. As not everyone is comfortable to solder SMD components, there are assembly instructions for JLCPCB in the repository so that JLCPCB may assemble the small SMD components for you. After that, only the USB connector as well as the DB9 connector are left to order and solder onto the preassembled board. This should be easy to do for everybody.
+The hardware design is open-source. It is designed to be assembled by the user in a DIY fashion. As not everyone is comfortable to solder SMD components, there are assembly instructions for JLCPCB in the repository so that JLCPCB may assemble the small SMD components for you. After that, only the USB connector as well as the DB9 connector are left to order and solder onto the preassembled board. This should be easy to do for everybody. If you are still hesistant to do all this yourself, you may contact me. I may have a few of those around.
