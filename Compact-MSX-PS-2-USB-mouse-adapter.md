@@ -23,7 +23,40 @@ TODO. Work in progress.
 
 ### Bill of Materials
 
-TODO. Work in progress.
+Parts that are required for the assembly to matter whether the board is ordered preassembled or not:
+
+| Quantity      | Label     | Part                                         | Example                        | Comments |
+| ------------- | ------    | -------                                      | -------                        | -------  |
+| 1             | J1        | DSUB9 Female Connector (MSX Mouse Connector) | [DSUB9 Female Connector]       |          |
+| 1             | J2        | USB Type A Female Connector                  | [USB2 Type-A Female Connector] |          |
+
+These parts are only necessary if the board isn't ordered with SMD parts preassembled:
+
+| Quantity      | Label          | Part                            | Example                        | Comments |
+| ------------- | ------         | -------                         | -------                        | -------  |
+| 1             | U1             | Atmega168PA-AU                  | [ATMega168PA-AU]               |          |
+| 2             | C2,C3          | 0805 22pF ceramic capacitor     | TODO                           |          |
+| 2             | C1,C4          | 0805 100nF ceramic capacitor    | TODO                           |          |
+| 1             | C5             | 0805 10uF ceramic capacitor     | TODO                           |          |
+| 1             | R1             | 0805 10k resistor               | TODO                           |          |
+| 1             | R2             | 0805 2k resistor                | TODO                           |          |
+| 1             | D1             | 0805 SMD LED blue               | TODO                           |          |
+| 1             | Y1             | TODO: 16Mhz crystal clock       | TODO                           |          |
+| 1             | J3             | 2.54mm male pin header 2x3 pins | TODO                           |          |
+
+Other parts that are prerequistites, but that do not belong to the PCB itself:
+
+| Quantity      | Part                                         | Example                        | Comments |
+| ------------- | -------                                      | -------                        | -------  |
+| 1             | PS/2 Compatible Mouse with USB Connector     | [PS/2 compatible USB Mouse]    | Note that PS/2 compatibility is required. Look for mice from quality vendors like Logitech that come with a PS/2 adapter etc. |
+| 1             | AVR programmer with 6-pin ISP interface      | [AVR Programmer]               |          |   
+
+
+[DSUB9 Female Connector]: https://www.reichelt.de/de/en/d-sub-buchse-9-polig-gewinkelt-w-p-107-09-2-1-0-p293993.html?GROUPID=7418&START=0&OFFSET=16&SID=95XyXewKwQAT8AAF1JIt054f6f31624bc69ece7f0827059f69e99&LANGUAGE=EN&&r=1
+[USB2 Type-A Female Connector]: https://www.reichelt.de/de/en/usb-panel-socket-series-a-angled-pcb-assembly-usb-aw-p22184.html?&nbc=1
+[PS/2 compatible USB Mouse]: https://www.amazon.de/gp/product/B002G3CJ4E/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1
+[AVR Programmer]: https://www.reichelt.de/de/en/usb-isp-programmer-for-all-avr-controllers-diamex-all-avr-p110345.html?search=avr+programmer&&r=1
+[ATMega168PA-AU]: https://www.lcsc.com/product-detail/ATMEL-AVR_Microchip-Tech-ATMEGA168PA-AU_C8728.html
 
 ### Build instructions
 
