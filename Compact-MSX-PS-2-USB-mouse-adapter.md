@@ -60,6 +60,8 @@ Other parts that are prerequistites, but that do not belong to the PCB itself:
 
 ### Build instructions
 
+_**Important note:** this board is designed to be used with PS/2 compatible USB mice. These are primarily old or special USB mice. Connecting a generic USB mouse that is not a PS/2 mouse may damage your Roland sampler._
+
 TODO. Work in progress.
 
 ### Software programming instructions
@@ -88,7 +90,7 @@ That's it. If that all went well, you'll have programmed the microcontroller and
 ### Compatibility
 
 The following devices have been tested and seem to work well:
-* Roland S-6760
+* Roland S-760
 
 ### Where can I get this?
 
