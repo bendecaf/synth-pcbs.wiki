@@ -45,5 +45,5 @@ The build is straight-forward. Just solder the components according to the label
 
 That's pretty much it.
 
-* Where can I get this?
+# Where can I get this?
 The hardware design is open-source. It is designed to be assembled by the user in a DIY fashion. Though be aware that soldering SMD components may not be easy for everyone. I don't usually sell these.
