@@ -15,7 +15,7 @@ Feedback is always very welcome 😄 Feel free to ask question in the [discussio
 ## Roland
 
 * [[Compact MSX PS/2-USB mouse adapter|Compact-MSX-PS-2-USB-mouse-adapter]]
-* [[RGBTOHDMI DIN8 TTL Buffer Board Adapter|RGBTOHDMI-DIN8-TTL-Buffer-Board-Adapter]]
+* [[RGBTOHDMI DIN8 TTL Buffer Board|RGBTOHDMI-DIN8-TTL-Buffer-Board]]
 
 
 
