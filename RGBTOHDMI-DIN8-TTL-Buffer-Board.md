@@ -42,6 +42,9 @@ In addition to the buffer board, you'll need also the following components:
 The build is straight-forward. Just solder the components according to the label. Two notes:
 * For the resistor networks RN1 and RN2 the orientation matters! The resistor networks have a small arrow marker. The arrow must be soldered to the pin that is marked on the PCB as well. 
 * Solder everything according to the pictures to the correct side of the PCB. 
+* You'll need an RGBTOHDMI profile for Roland samplers. For S-760, I have created a profile that works fine for me. This profile is located [here](https://github.com/bzeiss/synth-pcbs/tree/main/roland-sxxx/rgbtohdmi-din8-adapter/profile). You'll need to copy the Roland_Sxx folder (including Default.txt and Roland_Sxx_60Hz.txt) to the sdcard folder "Profiles/6-12_BIT_RGB". Copy the file "profile_6-12_BIT_RGB.txt" to the sdcard root folder. The Roland sampler must be configured to use NTSC in order for this to work properly. The S-760 setup mode can be accessed by pressing the Mode button while powering on. For other devices, you'll likely find information on this on http://llamamusic.com.
+
+
 
 That's pretty much it.
 
