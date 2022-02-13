@@ -25,7 +25,7 @@ Note that I absolutely cannot be held responsible for any damage this may cause 
 Parts that are required for the assembly for the RGBTOHDMI DIN8 TTL Buffer Board. Examples are linked. The BOM is essentially the same as for the RGBTOHDMI TTL PC buffer board except for P4 which is replaced by the DIN8 J1.
 
 In addition to the buffer board, you'll need also the following components:
-* A Raspberry Pi Zero. Try to get the cheap €6-7 one if possible. There is no advantage in using the more expensive Pi Zero variants.
+* A Raspberry Pi Zero 1.3. It should be priced somewhere around 5-7 EUR. These might be hard to get during the component shortage. A Pi Zero WH should work as well. Pi Zero2 should be supported with more recent RGBTOHDMI releases as well. There is no advantage in using the more expensive Pi Zero variants though. Wifi and bluetooth aren't needed. Just be aware that to my knowledge all Pi Zero variants except for the Pi Zero WH don't have the GPIO pins soldered on. So you might have to get a GPIO pin header for the Pi Zero as well depending on the model that you buy.
 * An RGBTOHDMI 12-Bit Board / hat for the Pi Zero. You can [build this yourself](https://github.com/hoglet67/RGBtoHDMI/wiki/Bill-of-Materials-%2812-Bit-Board%29) or buy it assembled from the [RGBTOHDMI sellers](https://github.com/hoglet67/RGBtoHDMI/wiki/Assembled-boards-for-sale) listed on the RGBTOHDMI project page. Note that these won't likely have this DIN8 TTL buffer board as it doesn't belong to the RGBTOHDMI project. It's something I have hacked together for my own use.
 
 | Quantity      | Label     | Part                                                                                                    | Comments               |
