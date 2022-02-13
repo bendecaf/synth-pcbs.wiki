@@ -6,7 +6,7 @@
 ### 🎹 Roland
 
 * [[Compact MSX PS/2-USB mouse adapter|Compact-MSX-PS-2-USB-mouse-adapter]]
-* [[RGBTOHDMI DIN8 TTL Buffer Board Adapter]]
+* [[RGBTOHDMI DIN8 TTL Buffer Board]]
 
 ### Other project sites:
 * [XFM2/XVA1 PCBs](https://github.com/bzeiss/xfm2-pcbs/wiki)
