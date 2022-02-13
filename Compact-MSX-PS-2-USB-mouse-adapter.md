@@ -23,7 +23,7 @@ TODO. Work in progress.
 
 ### Bill of Materials
 
-Parts that are required for the assembly to matter whether the board is ordered preassembled or not:
+Parts that are required for the assembly no matter whether the board is ordered preassembled or not:
 
 | Quantity      | Label     | Part                                         | Example                        | Comments |
 | ------------- | ------    | -------                                      | -------                        | -------  |
