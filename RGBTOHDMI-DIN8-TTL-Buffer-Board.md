@@ -16,8 +16,8 @@ Note that I absolutely cannot be held responsible for any damage this may cause 
 </p>
 
 # Schematic, Layout and Gerbers
-* [RGBTOHDMI DIN8 TTL Adapter Schematic](https://github.com/bzeiss/synth-pcbs/files/8055391/rgbtohdmi_din8_ttl_adapter_schematic.pdf)
-* [RGBTOHDMI DIN8 TTL Adapter Board Layout](https://user-images.githubusercontent.com/884834/153749985-0c3710ef-f11f-42cd-b643-b224e1107be1.jpg)
+* [Schematic](https://github.com/bzeiss/synth-pcbs/files/8055391/rgbtohdmi_din8_ttl_adapter_schematic.pdf)
+* [PCB Layout](https://user-images.githubusercontent.com/884834/153749985-0c3710ef-f11f-42cd-b643-b224e1107be1.jpg)
 * [Gerber](https://github.com/bzeiss/synth-pcbs/raw/main/roland-sxxx/rgbtohdmi-din8-adapter/gerber/gerber.zip)
 
 # Bill of Materials
