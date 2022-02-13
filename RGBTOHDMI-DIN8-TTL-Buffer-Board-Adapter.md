@@ -1,14 +1,49 @@
-This is an RGBTOHDMI DIN8 TTL buffer board adapter for Roland samplers (tested with S-760 only so far!). It allows the direct connection of the DIN8 RGB connector to a Raspberry Pi Zero + RGBTOHDMI 12-bit board/hat by sandwiching the DIN8 TTL buffer board adapter in between. The adapter board is based on multiple sources:
+This is an [RGBTOHDMI](https://github.com/hoglet67/RGBtoHDMI/wiki) DIN8 TTL buffer board for Roland samplers (tested with S-760 only so far!). It allows the direct connection of the DIN8 RGB connector to a Raspberry Pi Zero + [RGBTOHDMI 12-bit board/hat](https://github.com/hoglet67/RGBtoHDMI/wiki) by sandwiching the DIN8 TTL buffer board adapter in between. The DIN8 TTL buffer board is based on multiple sources:
 * The Open Source [TTL Buffer Board](https://github.com/hoglet67/RGBtoHDMI/wiki/Bill-of-Materials-%28TTL-Buffer-Boards%29) from the RGBTOHDMI project. This Roland DIN8 TTL Buffer board is a direct derivative of those designs which essentially just rewires the outputs to a DIN8 connector.
 * The [RGB wiring information that is provided by llamamusic](http://llamamusic.com/s50s550/DIY_page.html#Video). Check out this excellent website. It's an invaluable source of knowledge for those old devices.
 
+Note that I absolutely cannot be held responsible for any damage this may cause for you. You'll use this at your own risk. I have created this for my own use and share this information and files free of charge for everyone to review and use.
+
 # Images
 
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/884834/153750054-efedbc22-f975-453c-b240-94504727fd9c.jpg" height="350">
+  <img src="https://user-images.githubusercontent.com/884834/153750063-16d9826c-0525-41d1-b40a-fa6d46a23e97.jpg" height="350"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/153750060-0003b16c-2870-4f2c-b299-93feeb1d72b4.jpg" height="350">
+  <img src="https://user-images.githubusercontent.com/884834/153750065-e881b5b4-3fcb-44f1-afd2-ddef91ca55e8.jpg" height="350"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/153750069-1f30190c-3aa9-477c-b060-53082bd4d0ee.jpg" height="350"><br/>
+  <img src="https://user-images.githubusercontent.com/884834/153750075-1294925f-3f1b-4d59-a3e7-7ca091592250.jpg" height="450"><br/>
+</p>
+
 # Schematic, Layout and Gerbers
+* [Gerber](https://github.com/bzeiss/synth-pcbs/blob/main/roland-sxxx/rgbtohdmi-din8-adapter/gerber/gerber.zip)
+* [RGBTOHDMI DIN8 TTL Adapter Schematic](https://github.com/bzeiss/synth-pcbs/files/8055391/rgbtohdmi_din8_ttl_adapter_schematic.pdf)
+* [RGBTOHDMI DIN8 TTL Adapter Board Layout](https://user-images.githubusercontent.com/884834/153749985-0c3710ef-f11f-42cd-b643-b224e1107be1.jpg)
 
 # Bill of Materials
 
+Parts that are required for the assembly for the RGBTOHDMI DIN8 TTL Buffer Board. Examples are linked. The BOM is essentially the same as for the RGBTOHDMI TTL PC buffer board except for P4 which is replaced by the DIN8 J1.
+
+In addition to the buffer board, you'll need also the following components:
+* A Raspberry Pi Zero. Try to get the cheap €6-7 one if possible. There is no advantage in using the more expensive Pi Zero variants.
+* An RGBTOHDMI 12-Bit Board / hat for the Pi Zero. You can [build this yourself](https://github.com/hoglet67/RGBtoHDMI/wiki/Bill-of-Materials-%2812-Bit-Board%29) or buy it assembled from the [RGBTOHDMI sellers](https://github.com/hoglet67/RGBtoHDMI/wiki/Assembled-boards-for-sale) listed on the RGBTOHDMI project page. Note that these won't likely have this DIN8 TTL buffer board as it doesn't belong to the RGBTOHDMI project. It's something I have hacked together for my own use.
+
+| Quantity      | Label     | Part                                                                                                    | Comments               |
+| ------------- | ------    | -------                                                                                                 | -------                |
+| 1             | C1        | [100nf 0805 Multilayer Ceramic Capacitor](https://uk.rs-online.com/web/p/ceramic-multilayer-capacitors/4646688)                                                                 | working voltage ≥ 10V  |
+| 2             | RN1, RN2  | [Bourns 4605X-101-472LF 4K7 x 4 Resistor Network](https://www.mouser.de/ProductDetail/652-4605X-1LF-4.7K)                                                         |                        |
+| 1             | U1        | [74LS245 TTL](https://www.mouser.de/ProductDetail/595-SN74LS245DW)	                                                                                      |                        |
+| 1             | P1        | [Samtec SSW-106-02-T-D-RA 2x6 way 0.1" female right angle PCB Header](https://www.mouser.de/ProductDetail/200-SSW10602TDRA)                                     |                        |
+| 1             | P2        | Pin Header 2.54mm 4 Pins                                                                                |                        |
+| 1             | J1        | [TE Connectivity 5211511-1 Circlular DIN8 Connector](https://www.mouser.de/ProductDetail/571-5211511-1) | Rather pricey at mouser, possibly cheaper somewhere else |
+
 # Build instructions
+
+The build is straight-forward. Just solder the components according to the label. Two notes:
+* For the resistor networks RN1 and RN2 the orientation matters! The resistor networks have a small arrow marker. The arrow must be soldered to the pin that is marked on the PCB as well. 
+* Solder everything according to the pictures to the correct side of the PCB. 
+
+That's pretty much it.
 
 * Where can I get this?
 The hardware design is open-source. It is designed to be assembled by the user in a DIY fashion. Though be aware that soldering SMD components may not be easy for everyone. I don't usually sell these.
