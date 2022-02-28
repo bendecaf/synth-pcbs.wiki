@@ -23,8 +23,8 @@ For assembling, the adapter PCB, you'll need the parts in the following table. Y
 
 | Quantity      | Label | Part                                                | Comments |
 | ------------- | ------| -------                                             | -------- |
-| 1             | RV1   | [Trimpot 9mm 10k Ohms (contrast)][trimpot_10k]      | Choose a sufficiently high wattage trimpot |
-| 1             | RV2   | [Trimpot 9mm 1k Ohms (backlight)][trimpot_1k]       | Choose a sufficiently high wattage trimpot |
+| 1             | RV1   | [Trimpot 9mm 10k Ohms (contrast)][trimpot_10k]      | Choose a sufficiently high wattage trimpot. Make sure it is adjusted to somewhere in the middle on first use. |
+| 1             | RV2   | [Trimpot 9mm 1k Ohms (backlight)][trimpot_1k]       | Choose a sufficiently high wattage trimpot. Make sure it is adjusted to somewhere in the middle on first use. |
 | 1             | J1    | [2x11 2.54mm pin socket][2by11_socket]              | |
 | 1             | J2    | [2x10 2.54mm pin header (shrouded)][2by10 header]   | |
 
