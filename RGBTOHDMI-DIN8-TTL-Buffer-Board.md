@@ -1,3 +1,5 @@
+_Please read the [disclaimer](https://github.com/bzeiss/synth-pcbs/wiki/Home) before consdering to use this._
+
 This is an [RGBTOHDMI](https://github.com/hoglet67/RGBtoHDMI/wiki) DIN8 TTL buffer board for Roland samplers (tested with S-760 only so far!). It allows the direct connection of the DIN8 RGB connector to a Raspberry Pi Zero + [RGBTOHDMI 12-bit board/hat](https://github.com/hoglet67/RGBtoHDMI/wiki) by sandwiching the DIN8 TTL buffer board adapter in between. The DIN8 TTL buffer board is based on multiple sources:
 * The Open Source [TTL Buffer Board](https://github.com/hoglet67/RGBtoHDMI/wiki/Bill-of-Materials-%28TTL-Buffer-Boards%29) from the RGBTOHDMI project. This Roland DIN8 TTL Buffer board is a direct derivative of those designs which essentially just rewires the outputs to a DIN8 connector.
 * The [RGB wiring information that is provided by llamamusic](http://llamamusic.com/s50s550/DIY_page.html#Video). Check out this excellent website. It's an invaluable source of knowledge for those old devices.
