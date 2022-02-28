@@ -19,14 +19,19 @@ Note that I absolutely cannot be held responsible for any damage this may cause 
 
 ### Bill of Materials
 
-For assembling, the adapter PCB, you'll need the parts in the following table. You can order from an electronics shop in your region, but you'll easily find those parts also at mouser or digikey. The example URLs are just that, examples. The trimpots in the URLs and images are slightly different from each other. I bought the parts that were available and didn't care for the exact same model.
+For assembling, the adapter PCB, you'll need the parts in the following table. You can order from an electronics shop in your region, but you'll easily find those parts also at mouser or digikey. The example URLs are just that, examples. The wattages of the examples might be too low. The trimpots in the URLs and images are slightly different from each other. I bought the parts that were available and didn't care for the exact same model.
 
-| Quantity      | Label | Part                                | Example URL |
-| ------------- | ------| -------                             | ----------- |
-| 1             | RV1   | Trimpot 9mm 10k Ohms (contrast)    | https://www.reichelt.de/einstellpotentiometer-liegend-10-kohm-9-mm-ca9pv10-10ka2020-p266604.html?LANGUAGE=EN |
-| 1             | RV2   | Trimpot 9mm 1k Ohms (backlight)    | https://www.reichelt.de/einstellpotentiometer-liegend-1-0-kohm-9-mm-acp-9-l-1k-p110250.html?LANGUAGE=EN |
-| 1             | J1    | 2x11 2.54mm pin socket              | https://www.reichelt.de/buchsenleisten-2-54-mm-2x11-gerade-mpe-094-2-022-p119933.html?LANGUAGE=EN |
-| 1             | J2    | 2x10 2.54mm pin header (shrouded)   | https://www.reichelt.de/wannenstecker-20-pol-gerade-han-520-6324-p175352.html?LANGUAGE=EN |
+| Quantity      | Label | Part                                                | Comments |
+| ------------- | ------| -------                                             | -------- |
+| 1             | RV1   | [Trimpot 9mm 10k Ohms (contrast)][trimpot_10k]      | Choose a sufficiently high wattage trimpot |
+| 1             | RV2   | [Trimpot 9mm 1k Ohms (backlight)][trimpot_1k]       | Choose a sufficiently high wattage trimpot |
+| 1             | J1    | [2x11 2.54mm pin socket][2by11_socket]              | |
+| 1             | J2    | [2x10 2.54mm pin header (shrouded)][2by10 header]   | |
+
+[trimpot_10k]: https://www.reichelt.de/einstellpotentiometer-liegend-10-kohm-9-mm-ca9pv10-10ka2020-p266604.html?LANGUAGE=EN
+[trimpot_1k]: https://www.reichelt.de/einstellpotentiometer-liegend-1-0-kohm-9-mm-acp-9-l-1k-p110250.html?LANGUAGE=EN
+[2by11_socket]: https://www.reichelt.de/buchsenleisten-2-54-mm-2x11-gerade-mpe-094-2-022-p119933.html?LANGUAGE=EN
+[2by10 header]: https://www.reichelt.de/wannenstecker-20-pol-gerade-han-520-6324-p175352.html?LANGUAGE=EN
 
 In addition, you'll need:
 - a 240x64 ERM24064 T6963 compatible display. I get these from buydisplay: https://www.buydisplay.com/graphic-display/graphic-display-module?resolution=158
