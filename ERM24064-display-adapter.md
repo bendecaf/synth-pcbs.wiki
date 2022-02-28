@@ -1,3 +1,5 @@
+_Please read the [disclaimer](https://github.com/bzeiss/synth-pcbs/wiki/Home) before consdering to use this._
+
 This is a small adapter PCB for replacing the display for E-MU E4-series samplers (tested with E-MU E5000 Ultra). The ERM24064 is fully compatible to T6963 and is thus mostly a plug and play replacement. However, the contrast needs to be adjusted in order to work with EMU samplers. The adapter PCB provides control for the contrast and backlight through trim pots. Other than that, it's mostly a pass-through PCB and just a (maybe) nicer solution than integrating the trim pots in the wiring. The PCB is a result of pointers given in the E-MU Emulator IV User Group and Music Gear Display Retrofits on Facebook who had built this solution already (without a special adapter PCB).
 
 Note that I absolutely cannot be held responsible for any damage this may cause for you. You'll use this at your own risk. I have created this for my own use and share this information and files free of charge for everyone to review and use.
