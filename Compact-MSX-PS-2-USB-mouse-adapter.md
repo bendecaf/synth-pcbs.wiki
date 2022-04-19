@@ -56,10 +56,10 @@ Other parts that are prerequistites, but that do not belong to the PCB itself:
 | 1             | AVR programmer with 6-pin ISP interface      | [AVR Programmer]               |          |   
 
 
-[DSUB9 Female Connector]: https://www.reichelt.de/de/en/d-sub-buchse-9-polig-gewinkelt-w-p-107-09-2-1-0-p293993.html?GROUPID=7418&START=0&OFFSET=16&SID=95XyXewKwQAT8AAF1JIt054f6f31624bc69ece7f0827059f69e99&LANGUAGE=EN&&r=1
-[USB2 Type-A Female Connector]: https://www.reichelt.de/de/en/usb-panel-socket-series-a-angled-pcb-assembly-usb-aw-p22184.html?&nbc=1
-[PS/2 compatible USB Mouse]: https://www.amazon.de/gp/product/B002G3CJ4E/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1
-[AVR Programmer]: https://www.reichelt.de/de/en/usb-isp-programmer-for-all-avr-controllers-diamex-all-avr-p110345.html?search=avr+programmer&&r=1
+[DSUB9 Female Connector]: https://www.reichelt.de/de/en/d-sub-buchse-9-polig-gewinkelt-w-p-107-09-2-1-0-p293993.html?LANGUAGE=EN
+[USB2 Type-A Female Connector]: https://www.reichelt.de/de/en/usb-panel-socket-series-a-angled-pcb-assembly-usb-aw-p22184.html
+[PS/2 compatible USB Mouse]: https://www.amazon.de/gp/product/B002G3CJ4E/ref=ppx_yo_dt_b_asin_title_o02_s00
+[AVR Programmer]: https://www.reichelt.de/de/en/usb-isp-programmer-for-all-avr-controllers-diamex-all-avr-p110345.html
 [ATMega168PA-AU]: https://www.lcsc.com/product-detail/ATMEL-AVR_Microchip-Tech-ATMEGA168PA-AU_C8728.html
 
 ### Build instructions
