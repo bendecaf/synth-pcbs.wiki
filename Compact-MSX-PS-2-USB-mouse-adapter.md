@@ -2,6 +2,10 @@
 
 _Please read the [disclaimer](https://github.com/bzeiss/synth-pcbs/wiki/Home) before consdering to use this._
 
+Before trying the PCBs below, you might want to check out these projects which I haven't tested, but look promising as they don't require a PS/2 mouse:
+* https://github.com/rigr/ESP32_USB_MSX
+* https://github.com/rigr/ESP32_BLE_MSX
+
 This is a more compact version of the MSX PS/2-USB mouse adapter for Roland samplers. I have found this Arduino-based solution on the Internet in an [MSX forum](https://www.msx.org/forum/msx-talk/hardware/use-10eu-connect-modern-mouse-msx) along with [this page](http://www.plzi.com/aanta/s770.asp) and [this page](http://www.johanmeuwissen.nl/msx/images/d/da/Mouse.ino). In addition, there is a seller on ebay who seems to sell an adapter. However, I thought it would be more fun to build my own version of the hardware in a smaller size and SMD components. I want to stress that the actual design is not my own, I simply improved what it is available to suit my own preferences.
 
 Note that I absolutely cannot be held responsible for any damage this may cause for you. You'll use this at your own risk. I have created this for my own use and share this information and files free of charge for everyone to review and use.
